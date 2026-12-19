@@ -7,21 +7,16 @@ class Solution {
             
             str+=words[i];
 
-            if(str.length()>=s.length()){
-                break;
+            if(str.length()>s.length()){
+                return false;
             }
 
-            if(str.equals(s.substring(0,str.length()))){
-                continue;
-            }else{
-                return false;
+            if(str.equals(s)){
+                return true;
             }
                            
         }
 
-        if(s.equals(str)){
-            return true;
-        }
         return false;
     }
 }
